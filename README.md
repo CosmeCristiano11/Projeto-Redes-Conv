@@ -109,6 +109,7 @@ pip3 install -r requirements.txt
 ```
 
 > **Nota:** se receber erro de permissão, use `pip3 install --user -r requirements.txt`
+> **Nota:** caso ocorra o erro `externally-managed-environment` ao instalar as dependências, crie e ative um ambiente virtual com `python3 -m venv .venv && source .venv/bin/activate` antes de executar `pip install -r requirements.txt` (sempre que abrir um novo terminal, ative o ambiente novamente com `source .venv/bin/activate` para dar continuidade).
 
 ---
 
